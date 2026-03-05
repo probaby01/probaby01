@@ -31,7 +31,7 @@ location: 🌍 Available for Remote Opportunities
 focus:
   - Cloud Infrastructure & Architecture
   - Container Orchestration (Kubernetes)
-  - Infrastructure as Code
+  - Infrastructure as Code (Terraform / CloudFormation)
   - Linux Systems Administration
 currently_seeking: Cloud Engineer | DevOps Engineer roles
 ```
@@ -54,6 +54,12 @@ currently_seeking: Cloud Engineer | DevOps Engineer roles
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
   <img src="https://img.shields.io/badge/GNU%20Bash-4EAA25?style=for-the-badge&logo=GNU%20Bash&logoColor=white" />
   <img src="https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white" />
+</p>
+
+### 🏗️ Infrastructure as Code
+<p>
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS_CloudFormation-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
 </p>
 
 ### 🐧 Systems
@@ -99,12 +105,13 @@ currently_seeking: Cloud Engineer | DevOps Engineer roles
       <p>Practical Linux sysadmin projects: <strong>user/group management</strong>, file permissions, cron job automation, process management, and system monitoring.</p>
     </td>
     <td width="50%">
-      <h3 align="center">🔧 More Coming Soon...</h3>
+      <h3 align="center">🏗️ Infrastructure as Code (IaC)</h3>
       <p align="center">
         <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" />
-        <img src="https://img.shields.io/badge/CI/CD-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
+        <img src="https://img.shields.io/badge/AWS_CloudFormation-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
+        <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
       </p>
-      <p>Currently working on <strong>Infrastructure as Code</strong> projects with Terraform and building CI/CD pipelines. Watch this space! 👀</p>
+      <p>Provisioned and managed cloud infrastructure using <strong>Terraform & CloudFormation</strong> — automating resource creation, version-controlling infrastructure, and enabling repeatable deployments.</p>
     </td>
   </tr>
 </table>
