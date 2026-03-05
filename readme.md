@@ -131,14 +131,6 @@ currently_seeking: Cloud Engineer | DevOps Engineer roles
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=probaby01&theme=algolia&no-frame=true&no-bg=true&margin-w=4&row=1" />
-</div>
-
----
-
 ## 📈 Contribution Activity
 
 <div align="center">
